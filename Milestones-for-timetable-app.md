@@ -1,12 +1,15 @@
-End of week 4
+### End of week 4
+
 - Displaying the map
 
 
-End of week 5
+### End of week 5
+
 - Display the Demo UI
 - Heuristic evaluation started
 
-End of week 6
+### End of week 6
+
 - API 
 
 End of week 7
@@ -14,22 +17,22 @@ End of week 7
 - 
 - 
 
-End of week 8
+### End of week 8
 - 
 - 
 - 
 
-End of week 9
+### End of week 9
 - 
 - 
 - 
 
-End of week 10
+### End of week 10
 - 
 - 
 - 
 
-End of week 11
+### End of week 11
 - 
 - 
 - 
