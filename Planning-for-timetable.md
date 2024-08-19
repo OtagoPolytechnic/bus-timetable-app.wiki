@@ -11,3 +11,6 @@ This app is for displaying the timetables.
 - and if time permits one that shows all the routes
 - everything needs to be conditionally rendered in regards to the timetable. 
 - it should be responsive for use on a small screen so it is still readable
+- show the route on a map when route selected 
+- show stops on the map
+- timetable data showing
