@@ -13,9 +13,8 @@
 - API 
 
 ### End of week 7
-- 
-- 
-- 
+- Displaying the services 
+- Displaying the map with the services 
 
 ### End of week 8
 - 
