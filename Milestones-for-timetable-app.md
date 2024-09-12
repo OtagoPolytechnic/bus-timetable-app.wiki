@@ -17,7 +17,7 @@
 - Displaying the map with the services 
 
 ### End of week 8
-- 
+- Redesigned Map. Will breakdown tasks into new objectives for a more unanimous concept of design
 - 
 - 
 
