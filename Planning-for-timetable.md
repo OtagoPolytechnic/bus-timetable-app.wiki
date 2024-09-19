@@ -14,3 +14,11 @@ This app is for displaying the timetables.
 - show the route on a map when route selected 
 - show stops on the map
 - timetable data showing
+
+
+
+
+With the updated API routes response.
+You make an array out of the trips, that have a day code for today.
+Then you make the timetable with the stops from the current trips stops and use the increment to make the time.
+The time for each stop will be the trip start time plus the increment that each stop has.
