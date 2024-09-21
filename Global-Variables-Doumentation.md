@@ -35,7 +35,7 @@ For any questions or feedback regarding this documentation, please contact me in
 ### Variable Name: `PRIMARY_BLUE`
 - **Type**: `String`
 - **Description**: This is the primary blue color used throughout the application for main buttons, headers, and highlights.
-- **Default Value**: `#4085D0`
+- **Default Value**: `#4681F4`
 - **Usage**: Applied in primary elements such as buttons and titles to ensure visual consistency across the UI.
 - **Scope**: Globally accessible across all components for UI styling.
 - **Notes**: Used primarily in the design to create a calm, professional tone for the interface.
@@ -43,7 +43,7 @@ For any questions or feedback regarding this documentation, please contact me in
 ### Variable Name: `SECONDARY_BLUE`
 - **Type**: `String`
 - **Description**: A secondary blue used for lighter shades or hover states in the application.
-- **Default Value**: `#4681F4`
+- **Default Value**: `##699dff`
 - **Usage**: Utilized in hover effects, borders, or secondary background areas.
 - **Scope**: Global.
 - **Notes**: Use this sparingly for secondary actions or to add slight variations to the blue theme.
