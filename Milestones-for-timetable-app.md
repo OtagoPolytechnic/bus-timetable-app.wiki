@@ -18,23 +18,20 @@
 
 ### End of week 8
 - Redesigned Map. Will breakdown tasks into new objectives for a more unanimous concept of design
-- 
-- 
+
 
 ### End of week 9
-- 
-- 
-- 
+- Displaying the stops 
+
 
 ### End of week 10
-- 
-- 
-- 
+- remove hardcode code lines 
+- Pull stops from API
 
 ### End of week 11
-- 
-- 
-- 
+- Change the stops layout
+- Responsiveness
+- Change the name of the services 
 
 ### End of week 12
 - 
