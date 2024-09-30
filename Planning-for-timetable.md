@@ -13,7 +13,7 @@ This app is for displaying the timetables.
 - it should be responsive for use on a small screen so it is still readable
 - show the route on a map when route selected 
 - show stops on the map
-- timetable data showing
+
 
 
 
