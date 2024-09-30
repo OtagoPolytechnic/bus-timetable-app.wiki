@@ -11,7 +11,7 @@ This document provides an overview of global variables used in this project. Eac
 - **Default Value**: The default value assigned to the variable if applicable.
 - **Usage**: Examples or instructions on how and where the variable is used in the project.
 - **Scope**: Indicates where the variable is accessible (e.g., globally, within a specific module or class).
-- **Notes**: Any additional information or special considerations related to the variable.
+- **Note**: Any additional information or special considerations related to the variable.
 
 
 ## Contributing to Documentation
