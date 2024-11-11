@@ -27,7 +27,9 @@ A detailed and interactive map integration to provide clear route visualization.
 * Timetable and Logic Development (Month 2): Implement day-based filtering, dynamic time calculations, and asynchronous API integration.
 * UI/UX Refinement and Responsiveness (Month 3): Design a mobile-responsive layout and test for user-centered functionality.
 * Testing and Final Adjustments (Month 4): Conduct in-depth testing, refine error handling, and finalize all features for launch-readiness.
-### Challenges and Strategic Responses: A clear project timeline helped manage complex aspects like React integration, API error handling, and real-time map functionality. By breaking down the project into specific phases, each challenge was handled with focused attention, leading to a comprehensive solution.
+
+### Challenges and Strategic Responses:
+A clear project timeline helped manage complex aspects like React integration, API error handling, and real-time map functionality. By breaking down the project into specific phases, each challenge was handled with focused attention, leading to a comprehensive solution.
 
 ## Research and Technology Selection
 New Technology Implementation: React Framework React was selected for its component-based architecture, enabling efficient state management and modular design, ideal for a complex and interactive interface. As React wasn’t part of my curriculum, I dedicated time to learning independently, covering concepts such as state management with useState, lifecycle control with useEffect, and asynchronous operations to manage real-time data fetching.
@@ -58,7 +60,8 @@ const calculateStopTime = (startTime: string, increment: number): string => {
   return tripStartTime.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: true });
 };
 
-### Design Thinking in UI/UX Design: I approached the UI design with a mobile-first methodology, ensuring that all elements are responsive and user-friendly. The interactive map was designed with clear markers and color-coded routes for an intuitive navigation experience.
+### Design Thinking in UI/UX Design: 
+I approached the UI design with a mobile-first methodology, ensuring that all elements are responsive and user-friendly. The interactive map was designed with clear markers and color-coded routes for an intuitive navigation experience.
 
 Evidence of Design-Driven Problem Solving: To enhance accessibility, I implemented responsive layouts, visual indicators for active routes, and easy-to-navigate buttons. This approach ensured that the application remains consistent across devices, catering to diverse user needs.
 
@@ -77,21 +80,25 @@ const fetchTimetableData = async (region: string) => {
   }
 };
 
-### Accurate Increment-Based Stop Timing: To provide accurate stop timings, each stop’s time is calculated from the trip’s start time plus an increment unique to each stop. This approach simplifies time management, as the algorithm naturally handles overflow and adjusts times accordingly.
+### Accurate Increment-Based Stop Timing: 
+To provide accurate stop timings, each stop’s time is calculated from the trip’s start time plus an increment unique to each stop. This approach simplifies time management, as the algorithm naturally handles overflow and adjusts times accordingly.
 
-### Responsive Design and Mobile Optimization: The app is designed to be fully responsive, with components adjusting for different screen sizes. The Combined Page layout adapts to mobile and desktop formats, ensuring consistent performance and accessibility.
+### Responsive Design and Mobile Optimization: 
+The app is designed to be fully responsive, with components adjusting for different screen sizes. The Combined Page layout adapts to mobile and desktop formats, ensuring consistent performance and accessibility.
 
 ## Problem-Solving and Challenges
 Learning Curve with React and Asynchronous Logic: As React was new, I dedicated extra time to understand useEffect and useState, essential for managing component lifecycle and real-time data changes. I gained confidence through trial and error, eventually optimizing data handling between components.
 
-### Complex Time Calculations for Dynamic Schedules: A significant challenge was implementing accurate time increments based on the trip’s start time. I used JavaScript’s Date object to handle each stop’s increment seamlessly, which resulted in a reliable time calculation process. This solution provides both accuracy and flexibility.
+### Complex Time Calculations for Dynamic Schedules: 
+A significant challenge was implementing accurate time increments based on the trip’s start time. I used JavaScript’s Date object to handle each stop’s increment seamlessly, which resulted in a reliable time calculation process. This solution provides both accuracy and flexibility.
 
 ### Error Management and Resilience: Handling real-time data in an API-driven application required robust error management. Implementing asynchronous functions with error-handling logic was crucial, ensuring that users experience minimal disruption if the API fails.
 
 ### Project Management and Team Communication
 Independent Work and Self-Directed Progress: Throughout the project, I set clear weekly goals and maintained consistent documentation of progress. My independent approach included meticulous tracking of milestones and adaptive planning to accommodate feedback.
 
-### Mentorship and Regular Communication: I provided transparent updates to my mentor, ensuring alignment on goals and receiving timely feedback. This collaboration was instrumental in refining the application, particularly in areas of design thinking and user experience.
+### Mentorship and Regular Communication:
+ I provided transparent updates to my mentor, ensuring alignment on goals and receiving timely feedback. This collaboration was instrumental in refining the application, particularly in areas of design thinking and user experience.
 
 ### Skill Development and Personal Growth
 Advancement in React and JavaScript: Developing this application significantly enhanced my skills in React, deepening my understanding of components, hooks, and state management. Additionally, I honed my JavaScript abilities, especially in asynchronous programming and time-based calculations.
@@ -100,11 +107,13 @@ Successfully integrating it as an interactive component demonstrates my ability 
 
 ### Reflection on Achievements and Future Improvements
 
-#### Achievements: This project illustrates my ability to learn independently, manage complex data, and create a dynamic and user-friendly application. The combination of technical skills and problem-solving demonstrated here has prepared me well for future projects, both academically and professionally.
+#### Achievements: 
+This project illustrates my ability to learn independently, manage complex data, and create a dynamic and user-friendly application. The combination of technical skills and problem-solving demonstrated here has prepared me well for future projects, both academically and professionally.
 
-#### Continuous Improvement Areas: While the current version achieves its objectives, I identified areas for future development:
+#### Continuous Improvement Areas: 
+While the current version achieves its objectives, I identified areas for future development:
 
-Enhanced filtering options: Adding more detailed filters (e.g., by bus type or frequency) could enhance user experience.
+#### Enhanced filtering options: Adding more detailed filters (e.g., by bus type or frequency) could enhance user experience.
 Offline data caching: Caching data for offline access would improve the app’s resilience in areas with limited connectivity.
 
 ## Conclusion
