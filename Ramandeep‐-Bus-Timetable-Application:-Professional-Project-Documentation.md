@@ -92,7 +92,8 @@ Learning Curve with React and Asynchronous Logic: As React was new, I dedicated 
 ### Complex Time Calculations for Dynamic Schedules: 
 A significant challenge was implementing accurate time increments based on the trip’s start time. I used JavaScript’s Date object to handle each stop’s increment seamlessly, which resulted in a reliable time calculation process. This solution provides both accuracy and flexibility.
 
-### Error Management and Resilience: Handling real-time data in an API-driven application required robust error management. Implementing asynchronous functions with error-handling logic was crucial, ensuring that users experience minimal disruption if the API fails.
+### Error Management and Resilience: 
+Handling real-time data in an API-driven application required robust error management. Implementing asynchronous functions with error-handling logic was crucial, ensuring that users experience minimal disruption if the API fails.
 
 ### Project Management and Team Communication
 Independent Work and Self-Directed Progress: Throughout the project, I set clear weekly goals and maintained consistent documentation of progress. My independent approach included meticulous tracking of milestones and adaptive planning to accommodate feedback.
